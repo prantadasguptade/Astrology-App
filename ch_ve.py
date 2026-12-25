@@ -5,7 +5,7 @@ import google.genai as genai
 GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
 client = genai.Client(api_key=GEMINI_API_KEY)
 
-st.title("Your Chinese Astrologer Companion")
+st.title("Your Astrologer Companion")
 Name = st.text_input("Enter your name: ")
 st.write(f"Hello,welcome to the astro app {Name}!")
 doy = st.number_input("Enter your date of year: ", min_value=1900, max_value=2026)
