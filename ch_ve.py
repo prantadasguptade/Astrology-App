@@ -1,8 +1,8 @@
 import streamlit as st
 import datetime
 import google.genai as genai
-
-client = genai.Client(api_key= st.secrets["GEMINI_API_KEY"])
+GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
+client = genai.Client(api_key = GEMINI_API_KEY)
 
 st.title("Your Chinese Astrologer Companion")
 Name = st.text_input("Enter your name: ")
