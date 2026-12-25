@@ -1,6 +1,6 @@
 import streamlit as st
 import datetime
-import google.genai as genai
+from google import genai
 
 GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
 client = genai.Client(api_key=GEMINI_API_KEY)
